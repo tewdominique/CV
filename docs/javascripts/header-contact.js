@@ -158,7 +158,7 @@ function createCallRequestLink() {
 
   const label = document.createElement("span");
   label.className = "md-header-phone__label";
-  label.textContent = "Request For Call";
+  label.textContent = "Request for call";
   link.append(createPhoneIcon(), label);
 
   return link;
@@ -176,7 +176,7 @@ function addHeaderOpportunity() {
   }
 
   const subject =
-    "Opportunity PR: Leadership, enterprise strategy, or AI role";
+    "Opportunity proposal: Leadership, enterprise strategy, or AI role";
   const body = [
     "Hello Dominique,",
     "",
@@ -199,19 +199,18 @@ function addHeaderOpportunity() {
   )}&body=${encodeURIComponent(body)}`;
   opportunity.setAttribute(
     "aria-label",
-    "Raise a PR opportunity by email for a leadership, enterprise strategy, or AI role"
+    "Raise an opportunity by email for a leadership, enterprise strategy, or AI role"
   );
   opportunity.title = "Email an opportunity proposal";
 
   const opportunityLabel = document.createElement("span");
   opportunityLabel.className = "md-header-opportunity__label";
-  opportunityLabel.textContent = "Raise PR opportunity";
+  opportunityLabel.textContent = "Raise an opportunity";
   opportunity.append(createPullRequestIcon(), opportunityLabel);
 
   const actions = document.createElement("div");
   actions.className = "md-header-actions";
   actions.append(opportunity, createCallRequestLink());
-  search.before(createHeaderLocation());
   search.before(actions);
 }
 
@@ -222,6 +221,7 @@ function initializePage() {
 }
 
 if (typeof document$ !== "undefined") {
+  initializePage();
   document$.subscribe(initializePage);
 } else if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", initializePage, {

@@ -1,3 +1,5 @@
+![Portrait of Dominique Tew](assets/profile.jpg){ .mobile-profile-photo }
+
 # Enterprise Architect
 
 I help financial-services teams understand complex technology landscapes and
@@ -29,6 +31,6 @@ interested in an organization that is ready to **invest in technology** and
 investment choices, and delivery.
 
 
-Recruiters can use **Raise PR opportunity** to email a proposal and start a conversation.
+Recruiters can use **Raise an opportunity** to email a proposal and start a conversation.
 
-Or use **Request For Call** to choose an available appointment slot.
+Or use **Request for call** to choose an available appointment slot.
