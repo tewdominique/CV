@@ -4,6 +4,136 @@
   --md-accent-fg-color: #2b827c;
 }
 
+.md-header {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  min-height: 3.25rem;
+}
+
+.md-header__inner {
+  height: 3.25rem;
+}
+
+.md-header__title {
+  position: relative;
+  height: 100%;
+  overflow: visible;
+}
+
+.md-header__title .md-header__ellipsis {
+  transform: translateY(-0.3rem);
+}
+
+.md-header__title::after {
+  position: absolute;
+  bottom: 0.15rem;
+  left: 0;
+  color: rgb(255 255 255 / 82%);
+  content: "TOGAF Certified Practitioner";
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.05rem;
+  white-space: nowrap;
+}
+
+.md-header-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  margin-right: 0.6rem;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.68rem;
+  white-space: nowrap;
+}
+
+.md-header-location__icon {
+  width: 0.85rem;
+  height: 0.85rem;
+  flex: none;
+}
+
+.md-header-opportunity {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 0.6rem;
+  padding: 0.3rem 0.45rem;
+  border: 1px solid rgb(255 255 255 / 40%);
+  border-radius: 0.25rem;
+  gap: 0.35rem;
+  color: inherit;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.md-header-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  margin-right: 0.6rem;
+}
+
+.md-header-opportunity__icon {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+}
+
+.md-header-opportunity:hover {
+  border-color: var(--md-accent-fg-color);
+  color: var(--md-accent-fg-color);
+}
+
+.md-header-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding-left: 0.45rem;
+  color: rgb(255 255 255 / 82%);
+  font-size: 0.62rem;
+  line-height: 1;
+  text-decoration: none;
+}
+
+.md-header-phone__icon {
+  width: 0.8rem;
+  height: 0.8rem;
+  flex: none;
+  fill: currentColor;
+}
+
+.md-header-phone:hover {
+  color: var(--md-accent-fg-color);
+}
+
+.md-header__topic[data-md-component="header-topic"] {
+  display: none;
+}
+
+.md-header__button.md-logo,
+.md-nav--primary .md-nav__title .md-logo {
+  display: none;
+}
+
+.md-nav--primary > .md-nav__title {
+  font-size: 0;
+}
+
+.md-sidebar--primary .md-sidebar__scrollwrap::before {
+  display: block;
+  width: 7.5rem;
+  height: 7.5rem;
+  margin: 1rem 0.6rem 1.25rem;
+  border-radius: 50%;
+  background: url("../assets/profile.jpg") center 45% / cover no-repeat;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
+  content: "";
+}
+
 .md-typeset h1 {
   font-size: 2.4rem;
   font-weight: 700;
@@ -38,5 +168,37 @@
 
   .md-content {
     max-width: 100%;
+  }
+}
+
+@media (max-width: 64rem) {
+  .md-header-location {
+    margin-right: 0.25rem;
+  }
+
+  .md-header-opportunity {
+    margin-right: 0.25rem;
+  }
+
+  .md-header-actions {
+    margin-right: 0.25rem;
+  }
+}
+
+@media (max-width: 40rem) {
+  .md-header-location {
+    display: none;
+  }
+
+  .md-header-opportunity__label {
+    display: none;
+  }
+
+  .md-header-opportunity::after {
+    content: "Opportunity";
+  }
+
+  .md-header-phone__label {
+    display: none;
   }
 }

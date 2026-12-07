@@ -1,12 +1,11 @@
-site_name: Dominique Tew | Enterprise Architect
+site_name: Dominique Tew
 site_description: Enterprise architecture, technology transformation, and front-office engineering.
 site_url: https://tewdominique.github.io/CV/
-repo_url: https://github.com/tewdominique/CV
-repo_name: tewdominique/CV
 
 theme:
   name: material
   font: false
+  logo: assets/profile.jpg
   palette:
     - scheme: default
       primary: blue grey
@@ -36,3 +35,6 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/header-contact.js

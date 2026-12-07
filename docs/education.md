@@ -15,7 +15,7 @@ Graduated with honors.
 
 - Azure Administrator (AZ-104)
 - Azure Solutions Architect Expert (AZ-305) — target
-- TOGAF
+- TOGAF Certified Practitioner
 
 ## Languages
 
