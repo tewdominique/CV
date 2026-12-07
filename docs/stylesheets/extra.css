@@ -252,6 +252,23 @@
 }
 
 @media (max-width: 40rem) {
+  .md-footer-meta__inner {
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .md-footer-meta__inner .md-copyright {
+    flex: 1 1 0;
+    min-width: 0;
+    margin: 0;
+  }
+
+  .md-footer-download {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
   .md-typeset .mobile-profile-photo {
     display: block;
     width: 6rem;
