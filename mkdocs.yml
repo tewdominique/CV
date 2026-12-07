@@ -1,0 +1,38 @@
+site_name: Dominique Tew | Enterprise Architect
+site_description: Enterprise architecture, technology transformation, and front-office engineering.
+site_url: https://tewdominique.github.io/CV/
+repo_url: https://github.com/tewdominique/CV
+repo_name: tewdominique/CV
+
+theme:
+  name: material
+  font: false
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: teal
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+
+nav:
+  - Overview: index.md
+  - Current state (AS-IS): current.md
+  - Target state (TO-BE): target.md
+  - Experience: experience.md
+  - Education & Credentials: education.md
+  - Skills: skills.md
+  - Download CV: assets/Dom_CV_EA_focus_2026.pdf
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css

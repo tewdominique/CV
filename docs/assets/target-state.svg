@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="510" viewBox="0 0 1000 510" role="img" aria-labelledby="title desc">
+  <title id="title">Target architecture leadership proposition</title>
+  <desc id="desc">For a Hong Kong finance or technology organization investing in technology and scaling, the target role is Senior Enterprise Architect or Chief Architect. The practice maps the current state, sets target direction, connects strategy to investment, and guides delivery to measurable outcomes.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#62748a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #213247; }
+      .context { fill: #263b55; }
+      .role { fill: #e6f3f1; stroke: #4a928a; stroke-width: 2; }
+      .step { fill: #f3f6f9; stroke: #cbd5df; stroke-width: 1.5; }
+      .outcome { fill: #fff; stroke: #9babbc; stroke-width: 1.5; }
+      .arrow { stroke: #62748a; stroke-width: 2.5; marker-end: url(#arrow); }
+      .white { fill: #fff; }
+      .heading { font-size: 19px; font-weight: 700; }
+      .label { font-size: 16px; font-weight: 700; }
+      .small { font-size: 14px; fill: #52657a; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="508" rx="18" fill="#fff" stroke="#e0e6ec"/>
+  <rect x="30" y="26" width="940" height="82" rx="14" class="context"/>
+  <text x="500" y="57" text-anchor="middle" class="heading white">THE ORGANIZATION I WANT TO HELP</text>
+  <text x="500" y="85" text-anchor="middle" font-size="16" class="white">Finance or technology · Hong Kong · Technology investment · Industrialize at scale</text>
+
+  <rect x="235" y="139" width="530" height="73" rx="14" class="role"/>
+  <text x="500" y="169" text-anchor="middle" class="heading">MY TARGET MANDATE</text>
+  <text x="500" y="194" text-anchor="middle" font-size="17">Senior Enterprise Architect or Chief Architect</text>
+
+  <path d="M500 212v26" class="arrow"/>
+  <text x="500" y="263" text-anchor="middle" class="label">ARCHITECTURE PRACTICE</text>
+
+  <rect x="30" y="281" width="216" height="96" rx="12" class="step"/>
+  <text x="138" y="312" text-anchor="middle" class="label">1 · Understand</text>
+  <text x="138" y="338" text-anchor="middle" class="small">Map the landscape,</text>
+  <text x="138" y="358" text-anchor="middle" class="small">dependencies &amp; constraints</text>
+  <path d="M249 329h29" class="arrow"/>
+
+  <rect x="282" y="281" width="202" height="96" rx="12" class="step"/>
+  <text x="383" y="312" text-anchor="middle" class="label">2 · Set direction</text>
+  <text x="383" y="338" text-anchor="middle" class="small">Define target states,</text>
+  <text x="383" y="358" text-anchor="middle" class="small">principles &amp; roadmaps</text>
+  <path d="M487 329h29" class="arrow"/>
+
+  <rect x="520" y="281" width="202" height="96" rx="12" class="step"/>
+  <text x="621" y="312" text-anchor="middle" class="label">3 · Align investment</text>
+  <text x="621" y="338" text-anchor="middle" class="small">Connect strategy,</text>
+  <text x="621" y="358" text-anchor="middle" class="small">business cases &amp; priorities</text>
+  <path d="M725 329h29" class="arrow"/>
+
+  <rect x="758" y="281" width="212" height="96" rx="12" class="step"/>
+  <text x="864" y="312" text-anchor="middle" class="label">4 · Guide delivery</text>
+  <text x="864" y="338" text-anchor="middle" class="small">Govern design, integration</text>
+  <text x="864" y="358" text-anchor="middle" class="small">&amp; actionable change</text>
+
+  <path d="M864 378v28H138v-22M383 378v28M621 378v-22M138 407v14M383 407v14M621 407v14M864 407v14" fill="none" stroke="#9babbc" stroke-width="1.5"/>
+  <rect x="30" y="426" width="940" height="58" rx="12" class="outcome"/>
+  <text x="500" y="450" text-anchor="middle" class="label">INTENDED OUTCOMES</text>
+  <text x="500" y="473" text-anchor="middle" class="small">Clear priorities · Less duplication · Interoperable platforms · Modernization that can ship · Measurable value</text>
+</svg>

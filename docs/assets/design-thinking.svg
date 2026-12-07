@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+  <title id="title">My architecture approach</title>
+  <desc id="desc">A continuous practice: understand the current state, shape the target, connect strategy to investment, guide delivery and integration, then measure outcomes and adapt.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#62748a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #213247; }
+      .step { fill: #f3f6f9; stroke: #cbd5df; stroke-width: 1.5; }
+      .accent { fill: #e6f3f1; stroke: #4a928a; stroke-width: 1.5; }
+      .arrow { stroke: #62748a; stroke-width: 2; marker-end: url(#arrow); }
+      .label { font-size: 15px; font-weight: 700; }
+      .small { font-size: 13px; fill: #52657a; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="248" rx="18" fill="#fff" stroke="#e0e6ec"/>
+  <rect x="20" y="57" width="166" height="92" rx="12" class="step"/>
+  <text x="103" y="91" text-anchor="middle" class="label">Understand</text>
+  <text x="103" y="117" text-anchor="middle" class="small">Current state</text>
+  <path d="M189 103h17" class="arrow"/>
+  <rect x="210" y="57" width="166" height="92" rx="12" class="accent"/>
+  <text x="293" y="91" text-anchor="middle" class="label">Shape</text>
+  <text x="293" y="117" text-anchor="middle" class="small">Target direction</text>
+  <path d="M379 103h17" class="arrow"/>
+  <rect x="400" y="57" width="184" height="92" rx="12" class="step"/>
+  <text x="492" y="91" text-anchor="middle" class="label">Connect</text>
+  <text x="492" y="117" text-anchor="middle" class="small">Strategy to investment</text>
+  <path d="M587 103h17" class="arrow"/>
+  <rect x="608" y="57" width="174" height="92" rx="12" class="step"/>
+  <text x="695" y="91" text-anchor="middle" class="label">Guide</text>
+  <text x="695" y="117" text-anchor="middle" class="small">Delivery and integration</text>
+  <path d="M785 103h17" class="arrow"/>
+  <rect x="806" y="57" width="174" height="92" rx="12" class="step"/>
+  <text x="893" y="91" text-anchor="middle" class="label">Measure</text>
+  <text x="893" y="117" text-anchor="middle" class="small">Outcomes and adapt</text>
+  <path d="M893 151v42H103v-37" fill="none" stroke="#9babbc" stroke-width="1.5" stroke-dasharray="5 5" marker-end="url(#arrow)"/>
+  <text x="498" y="221" text-anchor="middle" class="small">A continuous architecture feedback loop</text>
+</svg>

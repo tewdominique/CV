@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="624" viewBox="0 0 1000 624" role="img" aria-labelledby="title desc">
+  <title id="title">Current architecture experience</title>
+  <desc id="desc">Business domains connect to front-office applications and workflows, integration and data, cloud and platform capabilities, and production operations. Architecture strategy and governance span all layers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#62748a"/>
+    </marker>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #213247; }
+      .layer { fill: #f3f6f9; stroke: #cbd5df; stroke-width: 1.5; }
+      .node { fill: #fff; stroke: #9babbc; stroke-width: 1.5; }
+      .accent { fill: #e6f3f1; stroke: #4a928a; stroke-width: 1.5; }
+      .arrow { fill: none; stroke: #62748a; stroke-width: 2; marker-end: url(#arrow); }
+      .heading { font-size: 15px; font-weight: 700; }
+      .label { font-size: 15px; font-weight: 600; }
+      .small { font-size: 13px; fill: #52657a; }
+      .band { fill: #263b55; }
+      .band-text { font-size: 15px; font-weight: 600; fill: #fff; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="998" height="622" rx="18" fill="#fff" stroke="#e0e6ec"/>
+  <text x="34" y="39" class="heading">SOCIÉTÉ GÉNÉRALE CIB · APAC / HONG KONG</text>
+  <text x="34" y="62" class="small">Experience across the business and technology lifecycle</text>
+
+  <rect x="32" y="82" width="936" height="75" rx="12" class="layer"/>
+  <text x="52" y="108" class="heading">BUSINESS DOMAINS</text>
+  <rect x="330" y="94" width="230" height="48" rx="9" class="node"/>
+  <text x="445" y="123" text-anchor="middle" class="label">Forex &amp; Rates</text>
+  <rect x="580" y="94" width="210" height="48" rx="9" class="node"/>
+  <text x="685" y="123" text-anchor="middle" class="label">Equities</text>
+  <rect x="810" y="94" width="138" height="48" rx="9" class="node"/>
+  <text x="879" y="114" text-anchor="middle" class="small">Sales · Trading</text>
+  <text x="879" y="132" text-anchor="middle" class="small">· Operations</text>
+
+  <path d="M445 157v21M685 157v21M879 157v21M445 178h434" class="arrow"/>
+  <path d="M666 178v16" class="arrow"/>
+  <rect x="32" y="195" width="936" height="89" rx="12" class="layer"/>
+  <text x="52" y="222" class="heading">APPLICATIONS &amp; WORKFLOWS</text>
+  <rect x="330" y="231" width="186" height="39" rx="8" class="node"/>
+  <text x="423" y="256" text-anchor="middle" class="label">Low-latency OMS / EMS</text>
+  <rect x="531" y="231" width="186" height="39" rx="8" class="node"/>
+  <text x="624" y="256" text-anchor="middle" class="label">Pre-trade platforms</text>
+  <rect x="732" y="231" width="216" height="39" rx="8" class="node"/>
+  <text x="840" y="256" text-anchor="middle" class="label">Pricing → booking</text>
+
+  <path d="M624 284v25" class="arrow"/>
+  <rect x="32" y="310" width="936" height="76" rx="12" class="layer"/>
+  <text x="52" y="338" class="heading">INTEGRATION &amp; DATA</text>
+  <rect x="330" y="322" width="286" height="47" rx="9" class="accent"/>
+  <text x="473" y="351" text-anchor="middle" class="label">Cross-business interoperability</text>
+  <rect x="631" y="322" width="317" height="47" rx="9" class="node"/>
+  <text x="789" y="342" text-anchor="middle" class="small">Architecture references</text>
+  <text x="789" y="359" text-anchor="middle" class="small">· systems cartography</text>
+
+  <path d="M624 386v25" class="arrow"/>
+  <rect x="32" y="412" width="936" height="76" rx="12" class="layer"/>
+  <text x="52" y="440" class="heading">PLATFORMS</text>
+  <rect x="330" y="424" width="286" height="47" rx="9" class="accent"/>
+  <text x="473" y="453" text-anchor="middle" class="label">APAC cloud adoption</text>
+  <rect x="631" y="424" width="317" height="47" rx="9" class="node"/>
+  <text x="789" y="444" text-anchor="middle" class="small">Hosting consolidation</text>
+  <text x="789" y="461" text-anchor="middle" class="small">· portfolio simplification</text>
+
+  <path d="M624 488v25" class="arrow"/>
+  <rect x="32" y="514" width="936" height="65" rx="12" class="layer"/>
+  <text x="52" y="542" class="heading">OPERATIONS &amp; DELIVERY</text>
+  <rect x="330" y="526" width="286" height="41" rx="9" class="node"/>
+  <text x="473" y="552" text-anchor="middle" class="label">Production · agile delivery</text>
+  <rect x="631" y="526" width="317" height="41" rx="9" class="node"/>
+  <text x="789" y="552" text-anchor="middle" class="label">Observability · design governance</text>
+
+  <rect x="32" y="590" width="936" height="25" rx="8" class="band"/>
+  <text x="500" y="608" text-anchor="middle" class="band-text">ARCHITECTURE STRATEGY · TARGET STATES · INVESTMENT CASES · DESIGN AUTHORITY</text>
+</svg>
