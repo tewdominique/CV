@@ -53,14 +53,18 @@
   flex: none;
 }
 
-.md-header-opportunity {
+.md-header-opportunity,
+.md-header-phone {
   display: inline-flex;
   align-items: center;
-  margin-right: 0.6rem;
+  box-sizing: border-box;
+  flex: 1 1 0;
+  width: auto;
+  min-height: 1.75rem;
+  gap: 0.35rem;
   padding: 0.3rem 0.45rem;
   border: 1px solid rgb(255 255 255 / 40%);
   border-radius: 0.25rem;
-  gap: 0.35rem;
   color: inherit;
   font-size: 0.65rem;
   font-weight: 600;
@@ -71,9 +75,9 @@
 
 .md-header-actions {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.1rem;
+  flex-direction: row;
+  align-items: stretch;
+  gap: 0.3rem;
   margin-right: 0.6rem;
 }
 
@@ -88,25 +92,15 @@
   color: var(--md-accent-fg-color);
 }
 
-.md-header-phone {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.25rem;
-  padding-left: 0.45rem;
-  color: rgb(255 255 255 / 82%);
-  font-size: 0.62rem;
-  line-height: 1;
-  text-decoration: none;
-}
-
 .md-header-phone__icon {
-  width: 0.8rem;
-  height: 0.8rem;
+  width: 1rem;
+  height: 1rem;
   flex: none;
   fill: currentColor;
 }
 
 .md-header-phone:hover {
+  border-color: var(--md-accent-fg-color);
   color: var(--md-accent-fg-color);
 }
 
@@ -121,17 +115,80 @@
 
 .md-nav--primary > .md-nav__title {
   font-size: 0;
+  padding-bottom: 0.35rem;
+}
+
+.md-sidebar-profile-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  box-sizing: border-box;
+  width: 7.5rem;
+  margin: 0.75rem 0.6rem 0.5rem;
+  font-size: 0.72rem;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.md-sidebar-profile-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+}
+
+.md-sidebar-profile-location .md-header-location__icon {
+  width: 0.85rem;
+  height: 0.85rem;
+}
+
+.md-sidebar-profile-citizenship {
+  color: var(--md-default-fg-color--light);
+}
+
+.md-nav--primary > .md-nav__list {
+  margin-top: 1.25rem;
 }
 
 .md-sidebar--primary .md-sidebar__scrollwrap::before {
   display: block;
   width: 7.5rem;
   height: 7.5rem;
-  margin: 1rem 0.6rem 1.25rem;
+  margin: 1rem 0.6rem 0.4rem;
   border-radius: 50%;
   background: url("../assets/profile.jpg") center 45% / cover no-repeat;
   box-shadow: 0 2px 8px rgb(0 0 0 / 18%);
   content: "";
+}
+
+.md-footer-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 0.25rem;
+  color: var(--md-footer-fg-color);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.md-footer-download:hover {
+  background-color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  color: #fff;
+}
+
+.md-footer-download__icon {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  fill: currentColor;
 }
 
 .md-typeset h1 {
@@ -176,10 +233,6 @@
     margin-right: 0.25rem;
   }
 
-  .md-header-opportunity {
-    margin-right: 0.25rem;
-  }
-
   .md-header-actions {
     margin-right: 0.25rem;
   }
@@ -190,15 +243,10 @@
     display: none;
   }
 
-  .md-header-opportunity__label {
-    display: none;
-  }
-
-  .md-header-opportunity::after {
-    content: "Opportunity";
-  }
-
-  .md-header-phone__label {
-    display: none;
+  .md-header-opportunity,
+  .md-header-phone {
+    gap: 0.2rem;
+    padding: 0.25rem 0.3rem;
+    font-size: 0.58rem;
   }
 }

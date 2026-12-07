@@ -1,6 +1,7 @@
 site_name: Dominique Tew
 site_description: Enterprise architecture, technology transformation, and front-office engineering.
 site_url: https://tewdominique.github.io/CV/
+copyright: Built with MkDocs
 
 theme:
   name: material
@@ -24,7 +25,6 @@ nav:
   - Experience: experience.md
   - Education & Credentials: education.md
   - Skills: skills.md
-  - Download CV: assets/Dom_CV_EA_focus_2026.pdf
 
 markdown_extensions:
   - admonition

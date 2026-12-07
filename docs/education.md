@@ -25,6 +25,4 @@ Graduated with honors.
 - Cantonese
 - Spanish — Academic
 
-## Additional information
-
-- Hong Kong and French citizenship
+**HK & French**

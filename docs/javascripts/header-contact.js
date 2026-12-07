@@ -59,6 +59,32 @@ function createHeaderLocation() {
   return location;
 }
 
+function addSidebarProfileDetails() {
+  const navTitle = document.querySelector(".md-nav--primary > .md-nav__title");
+
+  if (
+    !navTitle ||
+    navTitle.nextElementSibling?.classList.contains(
+      "md-sidebar-profile-details"
+    )
+  ) {
+    return;
+  }
+
+  const details = document.createElement("div");
+  details.className = "md-sidebar-profile-details";
+
+  const location = createHeaderLocation();
+  location.className = "md-sidebar-profile-location";
+
+  const citizenship = document.createElement("span");
+  citizenship.className = "md-sidebar-profile-citizenship";
+  citizenship.textContent = "HK & French";
+
+  details.append(location, citizenship);
+  navTitle.after(details);
+}
+
 function createPhoneIcon() {
   const namespace = "http://www.w3.org/2000/svg";
   const icon = document.createElementNS(namespace, "svg");
@@ -78,38 +104,61 @@ function createPhoneIcon() {
   return icon;
 }
 
+function createDownloadIcon() {
+  const namespace = "http://www.w3.org/2000/svg";
+  const icon = document.createElementNS(namespace, "svg");
+  const path = document.createElementNS(namespace, "path");
+
+  icon.setAttribute("viewBox", "0 0 24 24");
+  icon.setAttribute("class", "md-footer-download__icon");
+  icon.setAttribute("aria-hidden", "true");
+  icon.setAttribute("focusable", "false");
+  path.setAttribute(
+    "d",
+    "M5 20h14v-2H5v2ZM19 9h-4V3H9v6H5l7 7 7-7Z"
+  );
+  path.setAttribute("fill", "currentColor");
+  icon.append(path);
+
+  return icon;
+}
+
+function addFooterDownload() {
+  const footer = document.querySelector(".md-footer-meta__inner");
+
+  if (!footer || footer.querySelector(".md-footer-download")) {
+    return;
+  }
+
+  const link = document.createElement("a");
+  link.className = "md-footer-download";
+  link.href = "assets/Dom_CV_EA_focus_2026.pdf";
+  link.download = "Dom_CV_EA_focus_2026.pdf";
+  link.setAttribute("aria-label", "Download Dominique Tew's CV as a PDF");
+
+  const label = document.createElement("span");
+  label.textContent = "Download CV";
+  link.append(createDownloadIcon(), label);
+  footer.append(link);
+}
+
 function createCallRequestLink() {
-  const subject = "Request for a conversation about a potential opportunity";
-  const body = [
-    "Hello Dominique,",
-    "",
-    "I'm contacting you because your profile combines enterprise architecture leadership, finance-domain experience, technology strategy, large-scale transformation, and delivery experience. I think this opportunity may align with your background and your openness to leadership, enterprise strategy, or AI roles.",
-    "",
-    "Role and level:",
-    "Company and domain:",
-    "Leadership or strategy mandate:",
-    "AI scope, if relevant:",
-    "Location and working arrangement:",
-    "",
-    "I'd welcome an initial discussion to explore whether there is a mutual fit. If so, we can arrange a call and exchange phone details.",
-    "",
-    "Best,",
-  ].join("\n");
   const link = document.createElement("a");
 
   link.className = "md-header-phone";
-  link.href = `mailto:tewdominique@gmail.com?subject=${encodeURIComponent(
-    subject
-  )}&body=${encodeURIComponent(body)}`;
+  link.href = "https://calendar.app.google/sm3dWFqXkVJFSKp76";
+  link.target = "_blank";
+  link.rel = "noopener noreferrer";
   link.setAttribute(
     "aria-label",
-    "Email Dominique Tew to request a call about a potential opportunity"
+    "Choose an available Google Calendar appointment slot to request a call"
   );
-  link.title = "Request a call by email";
+  link.title =
+    "Choose an available slot and provide your name, email, and LinkedIn profile.";
 
   const label = document.createElement("span");
   label.className = "md-header-phone__label";
-  label.textContent = "Request a call";
+  label.textContent = "Request For Call";
   link.append(createPhoneIcon(), label);
 
   return link;
@@ -118,7 +167,11 @@ function createCallRequestLink() {
 function addHeaderOpportunity() {
   const search = document.querySelector(".md-header .md-search");
 
-  if (!search || document.querySelector(".md-header-opportunity")) {
+  if (!search) {
+    return;
+  }
+
+  if (document.querySelector(".md-header-opportunity")) {
     return;
   }
 
@@ -146,13 +199,13 @@ function addHeaderOpportunity() {
   )}&body=${encodeURIComponent(body)}`;
   opportunity.setAttribute(
     "aria-label",
-    "Raise an opportunity by email for a leadership, enterprise strategy, or AI role"
+    "Raise a PR opportunity by email for a leadership, enterprise strategy, or AI role"
   );
   opportunity.title = "Email an opportunity proposal";
 
   const opportunityLabel = document.createElement("span");
   opportunityLabel.className = "md-header-opportunity__label";
-  opportunityLabel.textContent = "Raise an Opportunity";
+  opportunityLabel.textContent = "Raise PR opportunity";
   opportunity.append(createPullRequestIcon(), opportunityLabel);
 
   const actions = document.createElement("div");
@@ -162,10 +215,18 @@ function addHeaderOpportunity() {
   search.before(actions);
 }
 
-if (document.readyState === "loading") {
-  document.addEventListener("DOMContentLoaded", addHeaderOpportunity, {
+function initializePage() {
+  addSidebarProfileDetails();
+  addFooterDownload();
+  addHeaderOpportunity();
+}
+
+if (typeof document$ !== "undefined") {
+  document$.subscribe(initializePage);
+} else if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initializePage, {
     once: true,
   });
 } else {
-  addHeaderOpportunity();
+  initializePage();
 }
