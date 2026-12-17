@@ -1,3 +1,7 @@
 .venv/
 __pycache__/
 site/
+node_modules/
+*.tsbuildinfo
+.vite/
+.vitest/

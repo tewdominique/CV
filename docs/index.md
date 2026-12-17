@@ -34,3 +34,5 @@ investment choices, and delivery.
 Recruiters can use **Raise an opportunity** to email a proposal and start a conversation.
 
 Or use **Request for call** to choose an available appointment slot.
+
+[Explore my career progression as an interactive portfolio](https://tewdominique.github.io/CV/interactive/){ #interactive-portfolio-link .md-button .md-button--primary }

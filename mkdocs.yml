@@ -47,3 +47,4 @@ extra_css:
 
 extra_javascript:
   - javascripts/header-contact.js
+  - javascripts/interactive-portfolio-link.js
